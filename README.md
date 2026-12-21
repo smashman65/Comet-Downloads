@@ -20,6 +20,14 @@ After reopening Comet, look for **Update** next to your compatibility build. You
 
 ### Moving story saves
 
-**Shaders & files → Import story save** accepts a compatible Vodka story slot. Select the `manifest` file inside its version folder, keeping files `0`, `1` and any `blobs` record beside it. Comet refuses occupied slots. PS5 backups and PS Plus cloud saves cannot be imported directly.
+To bring PS5 progress into Comet, close the game and open **Story saves**. Note the empty manual slot shown there.
+
+1. Click **Install Save Garage** or **Open Save Garage**. This optional app comes from [NotHGM’s official release](https://github.com/NotHGM/save-garage/releases). Select your PS5 story in Save Garage or open your GarlicSaves file there.
+2. Under **Where you’ll play it**, choose **PC port (Xbox build)** → **Only its slot folder**. Select the empty manual slot Comet suggested and click **Download the folder**.
+3. Return to **Story saves**. Click **Review latest export** or **Choose ZIP**, check the mission and slot, then confirm. Use **Load Game** in story mode to continue.
+
+Comet adds one save without replacing or renumbering existing slots. It also accepts a Save Garage Xbox data/header ZIP. Console transfers and sign-in stay in Save Garage. Raw PS5 backups and PS Plus cloud saves cannot be imported directly.
+
+For a Vodka slot, open **Shaders & files → Import story save**. Select `manifest` inside its version folder, keeping files `0`, `1` and any `blobs` record beside it.
 
 Vodka is an independent project. Each modified build's source, license and notices accompany the matching release. The Comet launcher source is private.
