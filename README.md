@@ -4,7 +4,7 @@
 
 Save the EXE somewhere convenient and open it. You can keep using the same file for future releases. No GitHub account is required.
 
-1. Open **Shaders & files**. Choose the folder containing your own game files. If necessary, select `game_scarlett_master.exe` separately.
+1. Open **Shaders & files → Choose folder**. Select the extracted game folder containing `game_scarlett_master.exe`, `MicrosoftGame.Config`, `shaders.rpf` and the game DLLs together. Comet selects the EXE automatically.
 2. Choose **Install** for Vodka. Comet downloads the compatible build and verifies the required libraries from their publishers. Or use **Choose build EXE** if you already have the matching Comet-compatible version.
 3. Set graphics and controls, then use **Play**. The first launch may take time to prepare shaders.
 
@@ -12,7 +12,11 @@ Comet includes no game files. Windows 10/11 x64 with .NET Framework 4.8 is recom
 
 ### Updates
 
-Comet checks for signed updates when opened and every six hours while running. New launcher versions take effect when you reopen Comet. The downloaded file stays in place. Installed versions, settings and saves live under `%LOCALAPPDATA%\CometLauncher`. You can keep playing offline after setup.
+Comet checks for signed updates each time you open it and every six hours while running. When a newer version is available, click **Download update** in the left sidebar. Once Comet says the update is ready, close it and reopen the same EXE. You can skip a download and get the offer again next time.
+
+Installed versions, settings and saves live under `%LOCALAPPDATA%\CometLauncher`. You can keep playing offline after setup.
+
+After reopening Comet, look for **Update** next to your compatibility build. You can also open the build list to update another installed build. Comet verifies the new package before switching and keeps your saves, controls, graphics settings and cache. Use **Install** in **Shaders & files** for a build you haven't installed yet.
 
 ### Moving story saves
 
