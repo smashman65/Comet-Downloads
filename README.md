@@ -12,11 +12,19 @@ Comet includes no game files. Windows 10/11 x64 with .NET Framework 4.8 is recom
 
 ### Updates
 
+**Comet v1.0.5 includes Vodka v0.9.0 stable.** If you have the preview, update Comet first, reopen it, then click **Update** next to Vodka. Keep your existing shader cache.
+
 Comet checks for signed updates each time you open it and every six hours while running. When a newer version is available, click **Download update** in the left sidebar. Once Comet says the update is ready, close it and reopen the same EXE. You can skip a download and get the offer again next time.
 
 Installed versions, settings and saves live under `%LOCALAPPDATA%\CometLauncher`. You can keep playing offline after setup.
 
 After reopening Comet, look for **Update** next to your compatibility build. You can also open the build list to update another installed build. Comet verifies the new package before switching and keeps your saves, controls, graphics settings and cache. Use **Install** in **Shaders & files** for a build you haven't installed yet.
+
+### Multiplayer on Vodka
+
+GitHub currently blocks new FasterMP downloads (HTTP 451). You can update Vodka and play **Story Mode** without FasterMP. Comet keeps existing mod files and saves. Online play with this release has not been verified.
+
+**Story Mode** is the default. Both modes use the same Comet keybinds. Multiplayer stores its own progress under `profiles\fastermp\data`. The **Story saves** page always points to story progress.
 
 ### Moving story saves
 
