@@ -4,15 +4,15 @@
 
 Save the EXE somewhere convenient and open it. You can keep using the same file for future releases. No GitHub account is required.
 
-1. Open **Shaders & files → Choose folder**. Select the extracted game folder containing `game_scarlett_master.exe`, `MicrosoftGame.Config`, `shaders.rpf` and the game DLLs together. Comet selects the EXE automatically.
-2. Choose **Install** for Vodka. Comet downloads the compatible build and verifies the required libraries from their publishers. Or use **Choose build EXE** if you already have the matching Comet-compatible version.
-3. Set graphics and controls, then use **Play**. The first launch may take time to prepare shaders.
+1. Stay online while Comet installs the included **Tequila v0.7.1** and downloads verified graphics and audio libraries. Tequila classic for NVIDIA RTX is selected on a fresh install. To retry setup or install Vodka v0.9.0, choose the build under **Shaders & files** and click **Install**.
+2. Open **Shaders & files → Choose folder**. Select the extracted game folder containing `game_scarlett_master.exe`, `MicrosoftGame.Config`, `shaders.rpf` and the game DLLs together. Comet selects the EXE automatically.
+3. Set graphics and controls, then use **Play**. Comet automatically prepares shaders and prioritizes common graphics pipelines. First setup can take several minutes. Keep the cache for future launches. New areas may still stutter.
 
 Comet includes no game files. Windows 10/11 x64 with .NET Framework 4.8 is recommended. The EXE has no Windows publisher certificate, so Windows may display a warning. Download only from this repository.
 
 ### Updates
 
-**Comet v1.0.5 includes Vodka v0.9.0 stable.** If you have the preview, update Comet first, reopen it, then click **Update** next to Vodka. Keep your existing shader cache.
+**Comet v1.0.6 includes Tequila v0.7.1.** Existing users keep their selected build. Choose Tequila from the build list to switch. Both Tequila and Vodka use your saved layout under **Controls → Edit keybinds**.
 
 Comet checks for signed updates each time you open it and every six hours while running. When a newer version is available, click **Download update** in the left sidebar. Once Comet says the update is ready, close it and reopen the same EXE. You can skip a download and get the offer again next time.
 
@@ -38,4 +38,4 @@ Comet adds one save without replacing or renumbering existing slots. It also acc
 
 For a Vodka slot, open **Shaders & files → Import story save**. Select `manifest` inside its version folder, keeping files `0`, `1` and any `blobs` record beside it.
 
-Vodka is an independent project. Each modified build's source, license and notices accompany the matching release. The Comet launcher source is private.
+Tequila and Vodka are independent projects. Each modified build's source, license and notices accompany the matching release. The Comet launcher source is private.
