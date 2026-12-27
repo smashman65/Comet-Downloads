@@ -12,7 +12,9 @@ Comet includes no game files. Windows 10/11 x64 with .NET Framework 4.8 is recom
 
 ### Updates
 
-**Comet v1.0.6 includes Tequila v0.7.1.** Existing users keep their selected build. Choose Tequila from the build list to switch. Both Tequila and Vodka use your saved layout under **Controls → Edit keybinds**.
+**Comet v1.0.7 turns on background shader compilation by default for all builds.** When you drive into a new area, the game can keep drawing while new shaders compile. Some shadows may appear late or flicker. Other causes of stutter remain possible.
+
+Tequila v0.7.1 gets this change with the launcher update. If you have Vodka installed, also click **Update** next to Vodka after reopening Comet, even if it already shows v0.9.0. Keep your shader cache.
 
 Comet checks for signed updates each time you open it and every six hours while running. When a newer version is available, click **Download update** in the left sidebar. Once Comet says the update is ready, close it and reopen the same EXE. You can skip a download and get the offer again next time.
 
