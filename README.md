@@ -12,7 +12,7 @@ Comet includes no game files. Windows 10/11 x64 with .NET Framework 4.8 is recom
 
 ### Updates
 
-**Comet v1.0.8 adds FasterMP support to Tequila.** After updating Comet, click **Update** next to Tequila even if it already shows v0.7.1. Keep your shader cache. The first launch checks it again.
+**Comet v1.0.9 fixes the FasterMP build 197 mismatch on build 214 servers.** Download the Comet update, reopen it, then choose **Multiplayer → Update & Play**. If you have v1.0.8 with the current Tequila or Vodka package, you can keep it and your shader cache.
 
 Comet checks for signed updates each time you open it and every six hours while running. When a newer version is available, click **Download update** in the left sidebar. Once Comet says the update is ready, close it and reopen the same EXE. You can skip a download and get the offer again next time.
 
@@ -22,9 +22,11 @@ After reopening Comet, look for **Update** next to your compatibility build. You
 
 ### Multiplayer on Tequila and Vodka
 
-If you already installed FasterMP through Comet, choose **Multiplayer → Play GTA VI**. The default FasterMP keys are **F8** for the server browser and **F9** for the console.
+Choose **Multiplayer**, then **Install & Play** for a new installation or **Update & Play** for Comet's original build 197. Comet downloads and verifies FasterMP build 214 from [FasterMP](https://fastermp.app/download). The update backs up the old mod files and keeps your saves. If you already have 214, choose **Play GTA VI**.
 
-GitHub currently blocks new FasterMP downloads (HTTP 451). If you have the original FasterMP p11.202 archive, choose **Multiplayer → Install from ZIP** and select `sixm-mod-p11.zip`. Comet checks the archive before installing it. Story Mode works without the mod.
+Press **F8** in game to join your server. For a LAN session, choose **Home** in the [FasterMP server setup](https://fastermp.app/docs/hosting) and keep the server running while you play. **F9** opens the console.
+
+For a manual install or upgrade, choose **Install from ZIP** and select the original build 214 `sixm-mod-p11.zip`. If the archive fails verification, check for a Comet update. Story Mode works without the mod.
 
 **Story Mode** is the default. Comet remembers the mode separately for each build. Tequila and Vodka share the same FasterMP installation and multiplayer progress under `profiles\fastermp\data`. Both modes use your Comet keybinds. The **Story saves** page always points to story progress.
 
