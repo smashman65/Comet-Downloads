@@ -4,7 +4,7 @@
 
 Save the EXE somewhere convenient and open it. You can keep using the same file for future releases. No GitHub account is required.
 
-1. Stay online while Comet installs the included **Tequila v0.7.1** and downloads verified graphics and audio libraries. Tequila classic for NVIDIA RTX is selected on a fresh install. To retry setup or install Vodka v0.9.0, choose the build under **Shaders & files** and click **Install**.
+1. Stay online while Comet installs the included **Tequila v0.8.0** and downloads verified graphics and audio libraries. Tequila Classic is selected on a fresh install. NVIDIA RTX is recommended. To retry setup or install Vodka v0.9.0, choose the build under **Shaders & files** and click **Install**.
 2. Open **Shaders & files → Choose folder**. Select the extracted game folder containing `game_scarlett_master.exe`, `MicrosoftGame.Config`, `shaders.rpf` and the game DLLs together. Comet selects the EXE automatically.
 3. Set graphics and controls, then use **Play**. Comet automatically prepares shaders and prioritizes common graphics pipelines. First setup can take several minutes. Keep the cache for future launches. New areas may still stutter.
 
@@ -12,7 +12,11 @@ Comet includes no game files. Windows 10/11 x64 with .NET Framework 4.8 is recom
 
 ### Updates
 
-**Comet v1.0.9 fixes the FasterMP build 197 mismatch on build 214 servers.** Download the Comet update, reopen it, then choose **Multiplayer → Update & Play**. If you have v1.0.8 with the current Tequila or Vodka package, you can keep it and your shader cache.
+**Comet v1.0.10 includes Tequila v0.8.0 Classic.** Update Comet, reopen it, then click **Update** next to **Tequila**. Keep your shader cache.
+
+For **8 GB graphics cards**, Classic now automatically lowers its texture streaming target. Start with **Xbox Series S**, **1920 × 1080**, **30 FPS** and **Frame generation Off**. On NVIDIA RTX, try **DLSS Balanced**. Actual performance depends on your PC.
+
+If the game slows down or crashes, click **Open logs** and share **Tequila-latest.txt**. If you launched again, the last run is **Tequila-previous.txt**. These local reports include graphics and driver information, memory usage, shader progress and available error codes. Other logs can contain personal folder paths.
 
 Comet checks for signed updates each time you open it and every six hours while running. When a newer version is available, click **Download update** in the left sidebar. Once Comet says the update is ready, close it and reopen the same EXE. You can skip a download and get the offer again next time.
 
