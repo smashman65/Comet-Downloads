@@ -4,7 +4,7 @@
 
 Save the EXE somewhere convenient and open it. You can keep using the same file for future releases. No GitHub account is required.
 
-1. Stay online while Comet installs the included **Tequila v0.8.0** and downloads verified graphics and audio libraries. Tequila Classic is selected on a fresh install. NVIDIA RTX is recommended. To retry setup or install Vodka v0.9.0, choose the build under **Shaders & files** and click **Install**.
+1. Stay online while Comet installs the included **Tequila v1.0.0** and downloads verified graphics and audio libraries. Tequila Classic is selected on a fresh install. NVIDIA RTX is recommended. To retry setup or install Vodka v0.9.0, choose the build under **Shaders & files** and click **Install**.
 2. Open **Shaders & files → Choose folder**. Select the extracted game folder containing `game_scarlett_master.exe`, `MicrosoftGame.Config`, `shaders.rpf` and the game DLLs together. Comet selects the EXE automatically.
 3. Set graphics and controls, then use **Play**. Comet automatically prepares shaders and prioritizes common graphics pipelines. First setup can take several minutes. Keep the cache for future launches. New areas may still stutter.
 
@@ -12,9 +12,9 @@ Comet includes no game files. Windows 10/11 x64 with .NET Framework 4.8 is recom
 
 ### Updates
 
-**Comet v1.0.10 includes Tequila v0.8.0 Classic.** Update Comet, reopen it, then click **Update** next to **Tequila**. Keep your shader cache.
+**Comet v1.0.11 includes Tequila v1.0.0 Classic.** Update Comet, reopen it, then click **Update** next to **Tequila**. Keep your shader cache. The first launch after upgrading from v0.8.0 can take 10 minutes or more while shaders are translated again. Later launches skip this step if the preparation is still current. Aircraft prompts now follow your Comet flight controls.
 
-For **8 GB graphics cards**, Classic now automatically lowers its texture streaming target. Start with **Xbox Series S**, **1920 × 1080**, **30 FPS** and **Frame generation Off**. On NVIDIA RTX, try **DLSS Balanced**. Actual performance depends on your PC.
+For **8 GB graphics cards**, Classic automatically lowers its texture streaming target. Start with **Xbox Series S**, **1920 × 1080**, **30 FPS** and **Frame generation Off**. On NVIDIA RTX, try **DLSS Balanced**. Actual performance depends on your PC.
 
 If the game slows down or crashes, click **Open logs** and share **Tequila-latest.txt**. If you launched again, the last run is **Tequila-previous.txt**. These local reports include graphics and driver information, memory usage, shader progress and available error codes. Other logs can contain personal folder paths.
 
@@ -26,11 +26,11 @@ After reopening Comet, look for **Update** next to your compatibility build. You
 
 ### Multiplayer on Tequila and Vodka
 
-Choose **Multiplayer**, then **Install & Play** for a new installation or **Update & Play** for Comet's original build 197. Comet downloads and verifies FasterMP build 214 from [FasterMP](https://fastermp.app/download). The update backs up the old mod files and keeps your saves. If you already have 214, choose **Play GTA VI**.
+Choose **Multiplayer**, then **Install & Play** for a new installation or **Update & Play** for Comet's original build 197. Comet downloads and verifies FasterMP build 215 from [FasterMP](https://fastermp.app/download). The update backs up the old mod files and keeps your saves. If you already have 214 or 215, choose **Play GTA VI**.
 
 Press **F8** in game to join your server. For a LAN session, choose **Home** in the [FasterMP server setup](https://fastermp.app/docs/hosting) and keep the server running while you play. **F9** opens the console.
 
-For a manual install or upgrade, choose **Install from ZIP** and select the original build 214 `sixm-mod-p11.zip`. If the archive fails verification, check for a Comet update. Story Mode works without the mod.
+For a manual install or upgrade, choose **Install from ZIP** and select the original build 215 or 214 `sixm-mod-p11.zip`. If the archive fails verification, check for a Comet update. Story Mode works without the mod.
 
 **Story Mode** is the default. Comet remembers the mode separately for each build. Tequila and Vodka share the same FasterMP installation and multiplayer progress under `profiles\fastermp\data`. Both modes use your Comet keybinds. The **Story saves** page always points to story progress.
 
